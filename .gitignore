@@ -1,0 +1,14 @@
+build/
+build_mingw/
+out/
+cmake-build-*/
+*.obj
+*.o
+*.exe
+*.a
+*.ninja_log
+*.ninja_deps
+CMakeCache.txt
+CMakeFiles/
+.vs/
+.vscode/

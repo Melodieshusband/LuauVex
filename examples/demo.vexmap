@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "dialect": "luau",
+  "profile": "vm",
+  "seed": 14753207408918942847,
+  "functions": [
+    {"id": 0, "name": "<main>", "blocks": 9},
+    {"id": 1, "name": "fn_1", "blocks": 1},
+    {"id": 2, "name": "fn_2", "blocks": 1}
+  ]
+}
